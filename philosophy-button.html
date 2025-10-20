@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>哲学按钮</title>
+    <style>
+        #theButton {
+            padding: 20px 40px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button id="theButton">不要点我</button>
+
+    <script>
+        const button = document.getElementById('theButton');
+        const messages = [
+            "你点了我，这改变了什么吗？并没有。",
+            "根据量子力学，在你点击的瞬间，另一个宇宙的你没有点击。",
+            "点击次数 +1。你的生命次数 -1。",
+            "这个按钮的价值在于它被点击的潜力，而你毁了它。",
+            "（按钮突然说起了外语）No me toques!",
+            "（按钮慢慢淡出消失，3秒后又重新出现）",
+            "系统提示：你的行为已被记录，并发送给了你的妈妈。"
+        ];
+
+        button.addEventListener('click', function() {
+            // 随机选择一个搞笑反馈
+            const randomIndex = Math.floor(Math.random() * messages.length);
+            alert(messages[randomIndex]);
+
+            // 还可以加一些额外效果，比如让按钮随机移动
+            // this.style.position = 'absolute';
+            // this.style.left = Math.random() * window.innerWidth * 0.8 + 'px';
+            // this.style.top = Math.random() * window.innerHeight * 0.8 + 'px';
+        });
+    </script>
+</body>
+</html>
